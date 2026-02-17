@@ -1,14 +1,13 @@
-# Compiler files
+﻿# secrets / local env
+.env
+*.key
+*.pem
+
+# local runs (you can keep, but we are publishing the zip instead)
+runs/
+
+# OS noise
+Thumbs.db
+.DS_Store
 cache/
 out/
-
-# Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-/broadcast/**/dry-run/
-
-# Docs
-docs/
-
-# Dotenv file
-.env

@@ -1,66 +1,20 @@
-## Foundry
+# Anchor-Immutable (Grok Replay Bundle)
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+This repo contains a replayable evidence bundle + verifier script.
 
-Foundry consists of:
+## Bundle
+- `bundle_run_20260217_120446.zip`
+- `verify_bundle.ps1`
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+## On-chain anchor (Sepolia)
+- Tx: `0xfa232f701d7087f829e99a6e98a804921d4db3b784bf6517b3f75a2a49daad05`
+- Merkle root (tx calldata input):
+  `0xe589233e6aa9639a50fce7af1cc54b4c7c36b48b36cb24c358e217c5e68192f1`
 
-## Documentation
+## Verify (PowerShell)
+Download the ZIP + verifier, then run:
 
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
-
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+```powershell
+powershell -ExecutionPolicy Bypass -File .\verify_bundle.ps1 `
+  -BundleZip .\bundle_run_20260217_120446.zip `
+  -TxHash 0xfa232f701d7087f829e99a6e98a804921d4db3b784bf6517b3f75a2a49daad05
