@@ -1,0 +1,8 @@
+﻿{
+    "schema":  "anchor-immutable/receipt@1",
+    "timestamp_utc":  "2026-02-17T17:04:46.9447697Z",
+    "evidence_dir":  "C:\\Users\\lhmsi\\evidence\\anchor-immutable\\evidence_items",
+    "evidence_count":  1,
+    "merkle_root_sha256":  "e589233e6aa9639a50fce7af1cc54b4c7c36b48b36cb24c358e217c5e68192f1",
+    "runner":  "lhmsi"
+}

@@ -1,0 +1,14 @@
+﻿{
+    "schema":  "anchor-immutable/manifest@1",
+    "timestamp_utc":  "2026-02-17T17:04:46.9589985Z",
+    "out_dir":  "C:\\Users\\lhmsi\\evidence\\anchor-immutable\\runs\\run_20260217_120446",
+    "merkle_root_sha256":  "e589233e6aa9639a50fce7af1cc54b4c7c36b48b36cb24c358e217c5e68192f1",
+    "receipt_sha256":  "c1dad247ca0b297635efc414d0843355b826bf7f378c94fa0d98973faf4c287c",
+    "items":  [
+                  {
+                      "path":  "C:\\Users\\lhmsi\\evidence\\anchor-immutable\\evidence_items\\item_001.txt",
+                      "sha256":  "e589233e6aa9639a50fce7af1cc54b4c7c36b48b36cb24c358e217c5e68192f1",
+                      "bytes":  51
+                  }
+              ]
+}
